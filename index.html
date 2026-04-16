@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Haven - Premium Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>Gourmet Haven</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#certificates" class="nav-link">Awards</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Image Slider -->
+    <section id="home" class="hero">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide fade">
+                    <img src="https://www.fancyfork.ca/assets/images_food/appetizers.jpg" alt="Delicious appetizers">
+                    <div class="slide-text">
+                        <h1>Welcome to Gourmet Haven</h1>
+                        <p>Experience Culinary Excellence</p>
+                    </div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://d39l2hkdp2esp1.cloudfront.net/img/photo/118574/118574_00_2x.jpg?20170410002713" alt="Fresh ingredients">
+                    <div class="slide-text">
+                        <h1>Fresh & Premium</h1>
+                        <p>The Finest Ingredients, Every Time</p>
+                    </div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.eC3UiZubarzSVdK10wSlTwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Fine dining experience">
+                    <div class="slide-text">
+                        <h1>Exceptional Service</h1>
+                        <p>Memorable Dining Experiences</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+
+            <!-- Slider Dots -->
+            <div class="dots-container">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Destination for Fine Dining</h3>
+                    <p>At Gourmet Haven, we believe that dining is more than just food – it's an experience. Our chefs craft each dish with passion, using only the finest and freshest ingredients sourced locally and internationally.</p>
+                    <p>With over 20 years of expertise in the culinary arts, we pride ourselves on delivering exceptional taste, stunning presentation and impeccable service.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h4>500+</h4>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h4>50+</h4>
+                            <p>Menu Items</p>
+                        </div>
+                        <div class="stat">
+                            <h4>20+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://imgs.search.brave.com/-Al5QVeQdWh8CKLG33B0KhzTDJvCITCEgFkCX6UMt7k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/Y3J1aXNlY3JpdGlj/Lm5ldC9jbXMtc2Iv/Zi8xMDA1MjMxLzQw/MzJ4MzAyNC83NGM3/MDI0YzI2L2ltZ180/NTM1LmpwZWc_YXV0/bz1mb3JtYXQsZW5o/YW5jZSZmaXQ9Y3Jv/cCZjcm9wPWVudHJv/cHkmcT01MCZ3PTIw/NDgmaXhsaWI9cmVh/Y3QtOS44LjE" alt="Restaurant ambiance">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-categories">
+                <button class="menu-btn active" onclick="filterMenu('all')">All</button>
+                <button class="menu-btn" onclick="filterMenu('appetizers')">Appetizers</button>
+                <button class="menu-btn" onclick="filterMenu('mains')">Main Course</button>
+                <button class="menu-btn" onclick="filterMenu('desserts')">Desserts</button>
+                <button class="menu-btn" onclick="filterMenu('beverages')">Beverages</button>
+            </div>
+
+            <table class="menu-table">
+                <thead>
+                    <tr>
+                        <th>Dish Name</th>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="menu-item appetizers">
+                        <td>Garlic Shrimp Saute</td>
+                        <td>Appetizers</td>
+                        <td>Succulent shrimp with garlic, herbs, and butter sauce</td>
+                        <td>$12.99</td>
+                    </tr>
+                    <tr class="menu-item appetizers">
+                        <td>Crispy Calamari</td>
+                        <td>Appetizers</td>
+                        <td>Golden fried squid rings with lemon aioli</td>
+                        <td>$11.99</td>
+                    </tr>
+                    <tr class="menu-item mains">
+                        <td>Pan-Seared Salmon</td>
+                        <td>Main Course</td>
+                        <td>Premium Atlantic salmon with seasonal vegetables</td>
+                        <td>$28.99</td>
+                    </tr>
+                    <tr class="menu-item mains">
+                        <td>Ribeye Steak</td>
+                        <td>Main Course</td>
+                        <td>24oz prime cut with truffle mashed potatoes</td>
+                        <td>$34.99</td>
+                    </tr>
+                    <tr class="menu-item mains">
+                        <td>Truffle Risotto</td>
+                        <td>Main Course</td>
+                        <td>Creamy Arborio rice with black truffle and parmesan</td>
+                        <td>$22.99</td>
+                    </tr>
+                    <tr class="menu-item desserts">
+                        <td>Chocolate Lava Cake</td>
+                        <td>Desserts</td>
+                        <td>Warm dark chocolate cake with molten center</td>
+                        <td>$8.99</td>
+                    </tr>
+                    <tr class="menu-item desserts">
+                        <td>Tiramisu</td>
+                        <td>Desserts</td>
+                        <td>Classic Italian dessert with mascarpone cream</td>
+                        <td>$7.99</td>
+                    </tr>
+                    <tr class="menu-item beverages">
+                        <td>Signature Cocktail</td>
+                        <td>Beverages</td>
+                        <td>House special blend with premium spirits</td>
+                        <td>$14.99</td>
+                    </tr>
+                    <tr class="menu-item beverages">
+                        <td>Fresh Smoothie</td>
+                        <td>Beverages</td>
+                        <td>Seasonal fruits and yogurt blend</td>
+                        <td>$6.99</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://imgs.search.brave.com/hChgdyB8UuIYws1p4Z9jAPnCBbk6K9DsQicqeTjQMcA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzE2LzA2LzczLzIx/LzM2MF9GXzE2MDY3/MzIxNDhfaTZ4aTJu/TjFXb3dRR3F1bEFa/YW1jaVc3M3NhSDVP/QXMuanBn" alt="Gourmet dish 1" onclick="openLightbox(this)">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://imgs.search.brave.com/bC3G8QEdar6ueDdnAhlvbJ9QXHWpNP9fJNeAdno-OXk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cGl4YWJheS5jb20v/cGhvdG8vMjAyMS8w/Ni8xMi8wMS8zOC9i/dWZmZXQtNjMyOTc1/N182NDAuanBn" alt="Gourmet dish 2" onclick="openLightbox(this)">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.freepik.com/premium-photo/interior-restaurant_1001804-31.jpg" alt="Restaurant interior" onclick="openLightbox(this)">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.freepik.com/premium-photo/professional-chef-preparing-gourmet-dish-with-precision-kitchen-setting_38013-20295.jpg" alt="Chef preparing food" onclick="openLightbox(this)">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.freepik.com/premium-photo/exquisite-fish-plating-culinary-masterpiece_153608-45483.jpg" alt="Plated masterpiece" onclick="openLightbox(this)">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.freepik.com/premium-photo/dessert-with-cream-cheesecake-it-fruit-cake-plate_662214-125919.jpg" alt="Dessert presentation" onclick="openLightbox(this)">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-content" id="lightboxImage">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+    
+    <!--Animation effect-->
+    <!-- From Uiverse.io by Vosoone --> 
+<div class="stage" role="img">
+  <svg
+    class="svg"
+    viewBox="0 0 1200 360"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="false"
+    role="img"
+    preserveAspectRatio="xMidYMid meet"
+  >
+    <defs>
+      <linearGradient id="wireGrad" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0%" stop-color="#1f2326"></stop>
+        <stop offset="50%" stop-color="#2f3438"></stop>
+        <stop offset="100%" stop-color="#16181a"></stop>
+      </linearGradient>
+
+      <linearGradient id="wireStripe" x1="0" x2="1">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.03)"></stop>
+        <stop offset="50%" stop-color="rgba(255,255,255,0.06)"></stop>
+        <stop offset="100%" stop-color="rgba(255,255,255,0.02)"></stop>
+      </linearGradient>
+
+      <radialGradient id="bulbGlow" cx="50%" cy="40%" r="60%">
+        <stop offset="0%" stop-color="white" stop-opacity="0.9"></stop>
+        <stop offset="45%" stop-color="white" stop-opacity="0.28"></stop>
+        <stop offset="100%" stop-color="white" stop-opacity="0"></stop>
+      </radialGradient>
+
+      <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.95)"></stop>
+        <stop offset="30%" stop-color="rgba(255,255,255,0.18)"></stop>
+        <stop offset="100%" stop-color="rgba(255,255,255,0.02)"></stop>
+      </linearGradient>
+
+      <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+        <fedropshadow
+          dx="0"
+          dy="6"
+          stdDeviation="10"
+          flood-color="#000"
+          flood-opacity="0.55"
+        ></fedropshadow>
+      </filter>
+
+      <filter id="glowBlur" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="12" result="blur"></feGaussianBlur>
+        <feMerge>
+          <feMergeNode in="blur"></feMergeNode>
+          <feMergeNode in="SourceGraphic"></feMergeNode>
+        </feMerge>
+      </filter>
+    </defs>
+
+    <g transform="translate(600,160)">
+      <ellipse class="back-spot" rx="420" ry="90" fill="#3b6cff"></ellipse>
+    </g>
+
+    <g class="wire-wrap">
+      <path
+        d="M40 90 C 160 30, 340 150, 480 90 S 740 40, 1160 95"
+        class="wire-base wire-shadow"
+        stroke="black"
+        stroke-width="22"
+        stroke-linecap="round"
+        fill="none"
+        opacity="0.18"
+      ></path>
+
+      <path
+        d="M40 80 C 160 20, 340 140, 480 80 S 740 30, 1160 85"
+        class="wire-base"
+        stroke="url(#wireGrad)"
+      ></path>
+
+      <path
+        d="M36 78 C 160 18, 340 138, 480 78 S 740 28, 1160 83"
+        stroke="url(#wireStripe)"
+        stroke-width="3"
+        fill="none"
+        stroke-linecap="round"
+        opacity="0.9"
+      ></path>
+
+      <path
+        d="M40 84 C 160 24, 340 144, 480 84 S 740 34, 1160 89"
+        stroke="#0c1114"
+        stroke-width="2"
+        fill="none"
+        opacity="0.9"
+      ></path>
+    </g>
+
+    <g class="lamp" transform="translate(100,105)">
+      <g class="bulb bulb-base" transform="translate(0,34) scale(1)">
+        <ellipse
+          class="glass"
+          cx="0"
+          cy="-6"
+          rx="28"
+          ry="36"
+          style="--on:#ff5a5a; --off:#211313; --dur:2.8s; --delay:0s; fill: var(--off);"
+        ></ellipse>
+        <ellipse
+          cx="0"
+          cy="-8"
+          rx="20"
+          ry="28"
+          fill="url(#bulbGlow)"
+          class="glow"
+        ></ellipse>
+      </g>
+      <line
+        class="hanger"
+        x1="0"
+        y1="-36"
+        x2="0"
+        y2="-6"
+        stroke="#0f1214"
+        stroke-width="4"
+        stroke-linecap="round"
+      ></line>
+      <rect class="socket" x="-22" y="-14" width="44" height="18" rx="4"></rect>
+    </g>
+
+    <g class="lamp" transform="translate(240,143)">
+      <g class="bulb bulb-base" transform="translate(0,34) scale(1)">
+        <ellipse
+          class="glass"
+          cx="0"
+          cy="-6"
+          rx="30"
+          ry="38"
+          style="--on:#ffd966; --off:#2b2208; --dur:2.1s; --delay:0.18s; fill: var(--off);"
+        ></ellipse>
+        <ellipse
+          cx="0"
+          cy="-9"
+          rx="22"
+          ry="30"
+          fill="url(#bulbGlow)"
+          class="glow"
+        ></ellipse>
+      </g>
+      <line
+        class="hanger"
+        x1="0"
+        y1="-60"
+        x2="0"
+        y2="-6"
+        stroke="#0f1214"
+        stroke-width="4"
+      ></line>
+      <rect class="socket" x="-20" y="-14" width="40" height="16" rx="4"></rect>
+    </g>
+
+    <g class="lamp" transform="translate(380,127)">
+      <g class="bulb bulb-base" transform="translate(0,34) scale(1)">
+        <ellipse
+          class="glass"
+          cx="0"
+          cy="-6"
+          rx="26"
+          ry="34"
+          style="--on:#7fe08a; --off:#072011; --dur:3.0s; --delay:0.6s; fill: var(--off);"
+        ></ellipse>
+        <ellipse
+          cx="0"
+          cy="-8"
+          rx="18"
+          ry="24"
+          fill="url(#bulbGlow)"
+          class="glow"
+        ></ellipse>
+      </g>
+      <line
+        class="hanger"
+        x1="0"
+        y1="-24"
+        x2="0"
+        y2="-6"
+        stroke="#0f1214"
+        stroke-width="4"
+      ></line>
+      <rect class="socket" x="-22" y="-14" width="44" height="18" rx="4"></rect>
+    </g>
+
+    <g class="lamp" transform="translate(540,108)">
+      <g class="bulb bulb-base" transform="translate(0,34) scale(1)">
+        <ellipse
+          class="glass"
+          cx="0"
+          cy="-6"
+          rx="29"
+          ry="36"
+          style="--on:#6fb3ff; --off:#061421; --dur:1.9s; --delay:0.12s; fill: var(--off);"
+        ></ellipse>
+        <ellipse
+          cx="0"
+          cy="-8"
+          rx="22"
+          ry="30"
+          fill="url(#bulbGlow)"
+          class="glow"
+        ></ellipse>
+      </g>
+      <line
+        class="hanger"
+        x1="0"
+        y1="-44"
+        x2="0"
+        y2="-6"
+        stroke="#0f1214"
+        stroke-width="4"
+      ></line>
+      <rect class="socket" x="-21" y="-14" width="42" height="17" rx="4"></rect>
+    </g>
+
+    <g class="lamp" transform="translate(700,63)">
+      <g class="bulb bulb-base" transform="translate(0,34) scale(1)">
+        <ellipse
+          class="glass"
+          cx="0"
+          cy="-6"
+          rx="27"
+          ry="36"
+          style="--on:#ff6bd6; --off:#2b0916; --dur:2.4s; --delay:0.45s; fill: var(--off);"
+        ></ellipse>
+        <ellipse
+          cx="0"
+          cy="-8"
+          rx="20"
+          ry="28"
+          fill="url(#bulbGlow)"
+          class="glow"
+        ></ellipse>
+      </g>
+      <line
+        class="hanger"
+        x1="0"
+        y1="-18"
+        x2="0"
+        y2="-6"
+        stroke="#0f1214"
+        stroke-width="4"
+      ></line>
+      <rect class="socket" x="-23" y="-14" width="46" height="18" rx="4"></rect>
+    </g>
+
+    <g class="lamp" transform="translate(860,110)">
+      <g class="bulb bulb-base" transform="translate(0,34) scale(1)">
+        <ellipse
+          class="glass"
+          cx="0"
+          cy="-6"
+          rx="31"
+          ry="40"
+          style="--on:#ffd1a3; --off:#2b1606; --dur:2.9s; --delay:0.9s; fill: var(--off);"
+        ></ellipse>
+        <ellipse
+          cx="0"
+          cy="-10"
+          rx="22"
+          ry="30"
+          fill="url(#bulbGlow)"
+          class="glow"
+        ></ellipse>
+      </g>
+      <line
+        class="hanger"
+        x1="0"
+        y1="-56"
+        x2="0"
+        y2="-6"
+        stroke="#0f1214"
+        stroke-width="4"
+      ></line>
+      <rect class="socket" x="-22" y="-14" width="44" height="18" rx="4"></rect>
+    </g>
+
+    <g class="lamp" transform="translate(1040,104)">
+      <g class="bulb bulb-base" transform="translate(0,34) scale(1)">
+        <ellipse
+          class="glass"
+          cx="0"
+          cy="-6"
+          rx="26"
+          ry="34"
+          style="--on:#9effb8; --off:#072314; --dur:2.0s; --delay:0.3s; fill: var(--off);"
+        ></ellipse>
+        <ellipse
+          cx="0"
+          cy="-8"
+          rx="18"
+          ry="24"
+          fill="url(#bulbGlow)"
+          class="glow"
+        ></ellipse>
+      </g>
+      <line
+        class="hanger"
+        x1="0"
+        y1="-28"
+        x2="0"
+        y2="-6"
+        stroke="#0f1214"
+        stroke-width="4"
+      ></line>
+      <rect class="socket" x="-20" y="-14" width="40" height="16" rx="4"></rect>
+    </g>
+
+    <g transform="translate(0,0)" opacity="0.45">
+      <ellipse
+        cx="100"
+        cy="220"
+        rx="40"
+        ry="10"
+        fill="#000"
+        opacity="0.15"
+      ></ellipse>
+      <ellipse
+        cx="240"
+        cy="260"
+        rx="44"
+        ry="11"
+        fill="#000"
+        opacity="0.14"
+      ></ellipse>
+      <ellipse
+        cx="380"
+        cy="234"
+        rx="36"
+        ry="9"
+        fill="#000"
+        opacity="0.13"
+      ></ellipse>
+      <ellipse
+        cx="540"
+        cy="216"
+        rx="46"
+        ry="12"
+        fill="#000"
+        opacity="0.14"
+      ></ellipse>
+      <ellipse
+        cx="700"
+        cy="238"
+        rx="42"
+        ry="10"
+        fill="#000"
+        opacity="0.13"
+      ></ellipse>
+      <ellipse
+        cx="860"
+        cy="208"
+        rx="48"
+        ry="12"
+        fill="#000"
+        opacity="0.14"
+      ></ellipse>
+      <ellipse
+        cx="1040"
+        cy="226"
+        rx="40"
+        ry="10"
+        fill="#000"
+        opacity="0.13"
+      ></ellipse>
+    </g>
+  </svg>
+
+  <style>
+    /* From Uiverse.io by Vosoone */ 
+:root {
+  --bg-1: #071022;
+  --bg-2: #0b1530;
+  --card-pad: 28px;
+  --wire-color-1: #2a2f33;
+  --wire-color-2: #15181a;
+  --wire-stroke: 10;
+  --bulb-width: 40;
+}
+.stage {
+  width: min(1100px);
+  padding: var(--card-pad);
+}
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 6px 0 12px;
+  color: #dfeeff;
+}
+.svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.wire-base {
+  fill: none;
+  stroke-width: var(--wire-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.wire-shadow {
+  opacity: 0.35;
+  filter: blur(6px);
+}
+.wire-wrap {
+  transform-origin: 50% 0;
+  animation: sway 6.8s ease-in-out infinite;
+}
+.socket {
+  fill: #222;
+  stroke: #0d0d0d;
+  stroke-width: 1;
+}
+.bulb {
+  transform-box: fill-box;
+  transform-origin: 50% 40%;
+  cursor: default;
+}
+@keyframes bulb-blink {
+  0% {
+    filter: none;
+    opacity: 1;
+  }
+  6% {
+    fill: var(--on);
+    filter: drop-shadow(0 0 10px var(--on));
+  }
+  18% {
+    fill: var(--on);
+    filter: drop-shadow(0 0 18px var(--on));
+  }
+  35% {
+    fill: var(--off);
+    filter: none;
+    opacity: 0.92;
+  }
+  60% {
+    fill: var(--off);
+    opacity: 0.95;
+  }
+  80% {
+    fill: var(--on);
+    filter: drop-shadow(0 0 12px var(--on));
+    opacity: 1;
+  }
+  100% {
+    fill: var(--off);
+    filter: none;
+    opacity: 0.96;
+  }
+}
+.bulb .glass {
+  transition: fill 0.12s linear;
+  animation: bulb-blink var(--dur, 2.6s) var(--delay, 0s) infinite ease-in-out;
+}
+.glass-highlight {
+  opacity: 0.9;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.hanger {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: hanger-sway 7.2s ease-in-out infinite;
+}
+@keyframes hanger-sway {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-1deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(0.9deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+.glow {
+  mix-blend-mode: screen;
+  opacity: 0.95;
+  transition: opacity 0.12s linear;
+  pointer-events: none;
+}
+@media (max-width: 720px) {
+  :root {
+    --card-pad: 16px;
+    --wire-stroke: 8;
+    --bulb-width: 34;
+  }
+  .title {
+    font-size: 15px;
+  }
+}
+@media (max-width: 420px) {
+  :root {
+    --wire-stroke: 6;
+    --bulb-width: 28;
+  }
+  .title {
+    font-size: 14px;
+  }
+}
+.bulb-base {
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.55));
+}
+.back-spot {
+  opacity: 0;
+  mix-blend-mode: screen;
+  filter: blur(18px);
+}
+
+  </style>
+</div>
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolutely phenomenal experience! The food was exquisite and the service was impeccable. Will definitely return!"</p>
+                    <p class="customer-name">- Sarah Johnson</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Best restaurant in the city! Fresh ingredients, creative dishes, and a wonderful ambiance. Highly recommended!"</p>
+                    <p class="customer-name">- Michael Chen</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The chef's special tasting menu was a culinary journey I'll never forget. Every course was perfectly paired!"</p>
+                    <p class="customer-name">- Emma Williams</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Outstanding presentation and delicious flavors. A bit pricey but worth every penny for a special occasion!"</p>
+                    <p class="customer-name">- David Martinez</p>
+                </div>
+            </div>
+
+            <!-- Feedback Form -->
+            <div class="feedback-section">
+                <h3>Share Your Experience</h3>
+                <form class="feedback-form" id="feedbackForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Rate Your Experience</option>
+                            <option value="5">Excellent (5 stars)</option>
+                            <option value="4">Good (4 stars)</option>
+                            <option value="3">Average (3 stars)</option>
+                            <option value="2">Poor (2 stars)</option>
+                            <option value="1">Terrible (1 star)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your feedback..." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Submit Feedback</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates & Awards Section -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title">Our Awards & Certifications</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="certificate-badge">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h4>Michelin Star 2023</h4>
+                    <p>Recognized for exceptional culinary excellence and innovative cuisine</p>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-badge">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h4>Best Restaurant Award</h4>
+                    <p>Voted best fine dining restaurant by Travel & Leisure Magazine</p>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-badge">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h4>Organic Certified</h4>
+                    <p>100% certified organic ingredients in our menu</p>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-badge">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4>Customer Choice</h4>
+                    <p>5-time winner of the Customer Choice Award</p>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-badge">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h4>ISO 9001 Certified</h4>
+                    <p>Quality management system certification</p>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-badge">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h4>International Excellence</h4>
+                    <p>Recognized globally for outstanding service</p>
+                </div>
+            </div>
+
+            <!-- Certification Details Table -->
+            <table class="certifications-table">
+                <thead>
+                    <tr>
+                        <th>Certification</th>
+                        <th>Issuing Body</th>
+                        <th>Date Awarded</th>
+                        <th>Validity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Michelin Star</td>
+                        <td>Michelin Guide</td>
+                        <td>December 2023</td>
+                        <td>2024-2025</td>
+                    </tr>
+                    <tr>
+                        <td>Organic Certification</td>
+                        <td>USDA/National Organic Program</td>
+                        <td>June 2023</td>
+                        <td>2023-2026</td>
+                    </tr>
+                    <tr>
+                        <td>ISO 9001:2015</td>
+                        <td>International Organization for Standardization</td>
+                        <td>March 2023</td>
+                        <td>2023-2025</td>
+                    </tr>
+                    <tr>
+                        <td>Food Safety Certificate</td>
+                        <td>Health Department</td>
+                        <td>January 2024</td>
+                        <td>2024-2027</td>
+                    </tr>
+                    <tr>
+                        <td>Excellence in Service</td>
+                        <td>Restaurant Association</td>
+                        <td>November 2023</td>
+                        <td>2023-2024</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Culinary Street, Gourmet City, GC 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>reservations@gourmethaventabcdefghijklmnop.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Thu: 11am - 10pm<br>Fri-Sat: 11am - 11pm<br>Sun: 5pm - 10pm</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Gourmet Haven</h4>
+                    <p>Premium dining experience with exceptional service and unforgettable cuisine.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <p>Monday - Thursday: 11 AM - 10 PM<br>
+                    Friday - Saturday: 11 AM - 11 PM<br>
+                    Sunday: 5 PM - 10 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gourmet Haven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
